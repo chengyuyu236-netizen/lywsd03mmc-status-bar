@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.log
+*.log.old
+*.csv
+*.png
+*.bak-*
+status_bar.quit
+.venv/
